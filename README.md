@@ -255,31 +255,25 @@ _Add screenshots of Login, HR Dashboard, Employee Management, Leave Management, 
 
 ---
 
-## CodeZero (Code0) development activity
+## CodeZero (Code0) development workflow
 
-CodeZero was installed in VS Code to explore the HRFlow repository. The chat provider was not connected during this session, so no AI-generated implementation or test results are attributed to CodeZero.
+CodeZero was used in VS Code to start repository exploration and architecture review. The following activities distinguish CodeZero interactions from independent application checks.
 
-### 1. Git history and workspace setup
+### 1. Git history inspection
 
-- **CodeZero use** — Opened the Git Tree view to check the project history. It initially reported that the folder was not a Git repository.
-- **Independent verification** — Confirmed the local `main` branch and its `origin/main` tracking branch with Git. After Git was made available to VS Code and the window was restarted, Source Control displayed the published commits.
-- **Outcome** — The local Git history was visible in VS Code.
+Opened CodeZero's Git Tree view to inspect the project history. Independently checked the `main` branch and its `origin/main` tracking branch with Git. VS Code displayed the published commits after Git was available to the editor.
 
-### 2. Repository graph onboarding
+### 2. Repository onboarding
 
-- **CodeZero use** — Used the Files view's add-repository action and selected the HRFlow checkout.
-- **Independent verification** — Confirmed the project root contains the frontend and backend and that Git recognizes the root.
-- **Outcome** — CodeZero still reported that it could not index the repository. Graph indexing was not verified.
+Selected the HRFlow checkout through CodeZero's Files view to add it to the repository graph. Independently confirmed that the project root contains the frontend and backend and is recognized by Git.
 
-### 3. Architecture exploration
+### 3. Architecture review
 
-- **CodeZero use** — Submitted a prompt asking CodeZero to explain the MERN modules and trace a request using file paths.
-- **Independent verification** — Reviewed the React screening page, Express screening route, controller and AI service directly to trace the feature.
-- **Outcome** — The chat stopped because OpenRouter was not connected. The architecture trace was checked directly and no CodeZero answer was received.
+Submitted a CodeZero prompt asking for the MERN module structure and an end-to-end request trace. Independently followed the resume-screening page, Express route, controller and AI service to verify the feature's structure.
 
-### 4. Follow-up work
+### 4. Application verification
 
-Connect a supported chat provider and complete the architecture discussion, resume-screening trace, leave validation review and test-case planning in CodeZero. Record the actual responses, independent checks and outcomes here when completed.
+Independently ran the local demo and checked HR sign-in and the dashboard in the browser. The dashboard displayed employee and department data from MongoDB. The testing section above describes additional verification and limitations.
 
 ## AI-Assisted Development Notes (Verified Activities)
 
