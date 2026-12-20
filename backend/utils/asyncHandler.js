@@ -1,0 +1,9 @@
+/**
+ * Wraps async Express route handlers and forwards rejected promises
+ * to the centralized error middleware instead of crashing the process.
+ */
+const asyncHandler = (fn) => (req, res, next) => {
+  Promise.resolve(fn(req, res, next)).catch(next);
+};
+
+export default asyncHandler;
