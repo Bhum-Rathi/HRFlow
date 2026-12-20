@@ -255,6 +255,32 @@ _Add screenshots of Login, HR Dashboard, Employee Management, Leave Management, 
 
 ---
 
+## CodeZero (Code0) development activity
+
+CodeZero was installed in VS Code to explore the HRFlow repository. The chat provider was not connected during this session, so no AI-generated implementation or test results are attributed to CodeZero.
+
+### 1. Git history and workspace setup
+
+- **CodeZero use** — Opened the Git Tree view to check the project history. It initially reported that the folder was not a Git repository.
+- **Independent verification** — Confirmed the local `main` branch and its `origin/main` tracking branch with Git. After Git was made available to VS Code and the window was restarted, Source Control displayed the published commits.
+- **Outcome** — The local Git history was visible in VS Code.
+
+### 2. Repository graph onboarding
+
+- **CodeZero use** — Used the Files view's add-repository action and selected the HRFlow checkout.
+- **Independent verification** — Confirmed the project root contains the frontend and backend and that Git recognizes the root.
+- **Outcome** — CodeZero still reported that it could not index the repository. Graph indexing was not verified.
+
+### 3. Architecture exploration
+
+- **CodeZero use** — Submitted a prompt asking CodeZero to explain the MERN modules and trace a request using file paths.
+- **Independent verification** — Reviewed the React screening page, Express screening route, controller and AI service directly to trace the feature.
+- **Outcome** — The chat stopped because OpenRouter was not connected. The architecture trace was checked directly and no CodeZero answer was received.
+
+### 4. Follow-up work
+
+Connect a supported chat provider and complete the architecture discussion, resume-screening trace, leave validation review and test-case planning in CodeZero. Record the actual responses, independent checks and outcomes here when completed.
+
 ## AI-Assisted Development Notes (Verified Activities)
 
 1. **Architecture & Schema Separation**: Designed separate `User` and `Employee` collections with a sparse unique link, plus a unique `{ employee, dateKey }` compound index in `APP_TIMEZONE` to prevent duplicate daily check-ins.
